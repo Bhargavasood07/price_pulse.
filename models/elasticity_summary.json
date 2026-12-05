@@ -1,0 +1,86 @@
+{
+  "global": {
+    "elasticity": -2.0804,
+    "std_err": 0.0412,
+    "ci_low": -2.1611,
+    "ci_high": -1.9998,
+    "p_value": 0.0,
+    "r_squared": 0.7155,
+    "sample_size": 9360,
+    "sensitivity": "Highly Elastic"
+  },
+  "products": {
+    "P101": {
+      "product_id": "P101",
+      "elasticity": -2.9812,
+      "std_err": 0.1071,
+      "ci_low": -3.1911,
+      "ci_high": -2.7712,
+      "p_value": 0.0,
+      "cross_price_elasticity": 1.2441,
+      "r_squared": 0.7212,
+      "sample_size": 1560,
+      "sensitivity": "Highly Elastic"
+    },
+    "P102": {
+      "product_id": "P102",
+      "elasticity": -2.4531,
+      "std_err": 0.125,
+      "ci_low": -2.6981,
+      "ci_high": -2.2081,
+      "p_value": 0.0,
+      "cross_price_elasticity": -0.7251,
+      "r_squared": 0.6102,
+      "sample_size": 1560,
+      "sensitivity": "Highly Elastic"
+    },
+    "P103": {
+      "product_id": "P103",
+      "elasticity": -2.3911,
+      "std_err": 0.0902,
+      "ci_low": -2.5679,
+      "ci_high": -2.2143,
+      "p_value": 0.0,
+      "cross_price_elasticity": 2.2925,
+      "r_squared": 0.7251,
+      "sample_size": 1560,
+      "sensitivity": "Highly Elastic"
+    },
+    "P104": {
+      "product_id": "P104",
+      "elasticity": -2.5231,
+      "std_err": 0.0993,
+      "ci_low": -2.7178,
+      "ci_high": -2.3284,
+      "p_value": 0.0,
+      "cross_price_elasticity": -1.718,
+      "r_squared": 0.6759,
+      "sample_size": 1560,
+      "sensitivity": "Highly Elastic"
+    },
+    "P105": {
+      "product_id": "P105",
+      "elasticity": -1.984,
+      "std_err": 0.1002,
+      "ci_low": -2.1804,
+      "ci_high": -1.7875,
+      "p_value": 0.0,
+      "cross_price_elasticity": 0.3034,
+      "r_squared": 0.7003,
+      "sample_size": 1560,
+      "sensitivity": "Highly Elastic"
+    },
+    "P106": {
+      "product_id": "P106",
+      "elasticity": -3.0953,
+      "std_err": 0.131,
+      "ci_low": -3.352,
+      "ci_high": -2.8386,
+      "p_value": 0.0,
+      "cross_price_elasticity": 2.5397,
+      "r_squared": 0.5765,
+      "sample_size": 1560,
+      "sensitivity": "Highly Elastic"
+    }
+  }
+}

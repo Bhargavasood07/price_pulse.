@@ -1,0 +1,27 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / frontend dependencies
+frontend/node_modules/
+
+# Runtime SQLite databases, generated datasets & live event logs
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/live_events/
+data/raw/*.csv
+data/processed/*.csv
+
+# Trained binary model pickles (rebuilt automatically on startup or via /api/retrain)
+models/*.pkl
+
+# Local environment secrets & OS junk
+.env
+.env.*
+.DS_Store
+Thumbs.db

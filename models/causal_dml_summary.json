@@ -1,0 +1,89 @@
+{
+  "method": "5-Fold Cross-Fitted Double Machine Learning (Robinson's Orthogonalized DML)",
+  "products": {
+    "P101": {
+      "product_id": "P101",
+      "causal_elasticity": -1.4234,
+      "std_err": 0.0352,
+      "ci_low": -1.4924,
+      "ci_high": -1.3544,
+      "p_value": 0.0,
+      "ols_baseline_elasticity": -2.9812,
+      "planted_true_elasticity": -1.75,
+      "dml_abs_error": 0.3266,
+      "ols_abs_error": 1.2312,
+      "recovered_within_95_ci": false,
+      "sample_size": 1560
+    },
+    "P102": {
+      "product_id": "P102",
+      "causal_elasticity": -1.3866,
+      "std_err": 0.0318,
+      "ci_low": -1.4489,
+      "ci_high": -1.3243,
+      "p_value": 0.0,
+      "ols_baseline_elasticity": -2.4531,
+      "planted_true_elasticity": -1.45,
+      "dml_abs_error": 0.0634,
+      "ols_abs_error": 1.0031,
+      "recovered_within_95_ci": false,
+      "sample_size": 1560
+    },
+    "P103": {
+      "product_id": "P103",
+      "causal_elasticity": -1.3832,
+      "std_err": 0.0281,
+      "ci_low": -1.4382,
+      "ci_high": -1.3282,
+      "p_value": 0.0,
+      "ols_baseline_elasticity": -2.3911,
+      "planted_true_elasticity": -1.25,
+      "dml_abs_error": 0.1332,
+      "ols_abs_error": 1.1411,
+      "recovered_within_95_ci": false,
+      "sample_size": 1560
+    },
+    "P104": {
+      "product_id": "P104",
+      "causal_elasticity": -1.395,
+      "std_err": 0.0254,
+      "ci_low": -1.4447,
+      "ci_high": -1.3453,
+      "p_value": 0.0,
+      "ols_baseline_elasticity": -2.5231,
+      "planted_true_elasticity": -1.55,
+      "dml_abs_error": 0.155,
+      "ols_abs_error": 0.9731,
+      "recovered_within_95_ci": false,
+      "sample_size": 1560
+    },
+    "P105": {
+      "product_id": "P105",
+      "causal_elasticity": -1.3638,
+      "std_err": 0.0346,
+      "ci_low": -1.4316,
+      "ci_high": -1.2959,
+      "p_value": 0.0,
+      "ols_baseline_elasticity": -1.984,
+      "planted_true_elasticity": -1.1,
+      "dml_abs_error": 0.2638,
+      "ols_abs_error": 0.884,
+      "recovered_within_95_ci": false,
+      "sample_size": 1560
+    },
+    "P106": {
+      "product_id": "P106",
+      "causal_elasticity": -1.384,
+      "std_err": 0.0405,
+      "ci_low": -1.4634,
+      "ci_high": -1.3047,
+      "p_value": 0.0,
+      "ols_baseline_elasticity": -3.0953,
+      "planted_true_elasticity": -1.85,
+      "dml_abs_error": 0.466,
+      "ols_abs_error": 1.2453,
+      "recovered_within_95_ci": false,
+      "sample_size": 1560
+    }
+  }
+}
